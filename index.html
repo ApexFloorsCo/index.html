@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Floors Co | Epoxy Chip Flooring – Coachella Valley</title>
+  <meta name="description" content="Premium epoxy chip flooring for garages, shops, and commercial spaces in the Coachella Valley. Call Apex Floors Co for a free quote today." />
+  <meta name="keywords" content="epoxy flooring Coachella Valley, chip floor Palm Springs, garage floor coating Indio, epoxy contractor Desert Hot Springs, Apex Floors" />
+  <meta property="og:title" content="Apex Floors Co | Epoxy Chip Flooring" />
+  <meta property="og:description" content="Premium epoxy chip flooring. Free quotes. Coachella Valley." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black: #080808;
+      --off-white: #f0ece3;
+      --gold: #c8a96e;
+      --gold-dark: #a8894e;
+      --muted: #888;
+      --gap: clamp(1.2rem, 5vw, 3rem);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--black);
+      color: var(--off-white);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: 0.03;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* HEADER */
+    header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 100;
+      padding: 1.1rem var(--gap);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(8,8,8,0.9);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .logo-wrap { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; }
+    .logo-img { height: 40px; width: auto; filter: invert(1); }
+    .logo-text { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; letter-spacing: 0.12em; color: var(--off-white); line-height: 1; }
+    .logo-text span { display: block; font-size: 0.5rem; letter-spacing: 0.3em; color: var(--gold); font-family: 'DM Sans', sans-serif; font-weight: 400; margin-top: 3px; }
+    nav { display: flex; align-items: center; gap: 0.3rem; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; transition: color 0.2s; padding: 0.4rem 0.8rem; }
+    nav a:hover { color: var(--gold); }
+    nav .nav-cta { background: var(--gold); color: var(--black); padding: 0.55rem 1.2rem; font-weight: 600; }
+    nav .nav-cta:hover { background: var(--gold-dark); color: var(--black); }
+    @media (max-width: 600px) { nav { display: none; } }
+
+    /* HERO */
+    .hero {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 8rem var(--gap) 5rem;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 40%, rgba(200,169,110,0.1) 0%, transparent 70%),
+        radial-gradient(ellipse at 15% 80%, rgba(200,169,110,0.05) 0%, transparent 50%);
+    }
+    #chips { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .chip { position: absolute; border-radius: 1px; opacity: 0; animation: chipDrift linear infinite; }
+    @keyframes chipDrift {
+      0%   { opacity: 0;   transform: translateY(-10px) rotate(0deg); }
+      8%   { opacity: 0.5; }
+      92%  { opacity: 0.1; }
+      100% { opacity: 0;   transform: translateY(100vh) rotate(540deg); }
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.8rem;
+    }
+    .hero-logo {
+      width: clamp(110px, 20vw, 190px);
+      height: auto;
+      filter: invert(1);
+      animation: logoIn 1.2s cubic-bezier(.22,1,.36,1) both;
+    }
+    @keyframes logoIn {
+      from { opacity: 0; transform: scale(0.82) translateY(20px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .eyebrow {
+      font-size: 0.68rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      animation: fadeUp 1s 0.35s both;
+    }
+    .eyebrow::before, .eyebrow::after { content: ''; width: 1.8rem; height: 1px; background: var(--gold); }
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3.5rem, 11vw, 9rem);
+      line-height: 0.92;
+      letter-spacing: 0.03em;
+      animation: fadeUp 1s 0.55s both;
+    }
+    h1 em { font-style: normal; color: var(--gold); display: block; }
+    .hero-sub {
+      font-size: clamp(0.88rem, 1.8vw, 1.05rem);
+      color: var(--muted);
+      max-width: 460px;
+      animation: fadeUp 1s 0.75s both;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; animation: fadeUp 1s 0.95s both; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: none; }
+    }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--gold); color: var(--black);
+      padding: 1rem 2rem;
+      font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+    .btn-gold:hover { background: var(--gold-dark); transform: translateY(-2px); box-shadow: 0 12px 30px rgba(200,169,110,0.3); }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      border: 1px solid rgba(255,255,255,0.15); color: var(--off-white);
+      padding: 1rem 2rem;
+      font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 400;
+      letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+    .scroll-line {
+      position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
+      font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); z-index: 1;
+    }
+    .scroll-line::after {
+      content: ''; width: 1px; height: 2.5rem;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+      animation: spulse 2s infinite;
+    }
+    @keyframes spulse { 0%,100% { opacity:.4; } 50% { opacity:1; } }
+
+    /* RULE */
+    .rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(200,169,110,0.25), transparent); margin: 0 var(--gap); }
+
+    /* SERVICES */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .svc { padding: 3rem 2.5rem; border-right: 1px solid rgba(255,255,255,0.05); transition: background 0.25s; }
+    .svc:last-child { border-right: none; }
+    .svc:hover { background: rgba(200,169,110,0.04); }
+    .svc-n { font-family: 'Bebas Neue', sans-serif; font-size: 2.8rem; color: rgba(200,169,110,0.18); line-height: 1; margin-bottom: 0.8rem; }
+    .svc-title { font-weight: 500; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.5rem; }
+    .svc-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+    /* CONTACT */
+    #contact { padding: 6rem var(--gap); display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    @media (max-width: 720px) { #contact { grid-template-columns: 1fr; gap: 3rem; } }
+    .sec-eyebrow {
+      font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.7rem;
+    }
+    .sec-eyebrow::before { content: ''; width: 1.5rem; height: 1px; background: var(--gold); }
+    h2 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.8rem, 7vw, 5.5rem); line-height: 0.95; margin-bottom: 1.5rem; }
+    h2 span { color: var(--gold); }
+    .contact-body { font-size: 0.88rem; color: var(--muted); max-width: 380px; margin-bottom: 2rem; line-height: 1.8; }
+    .cards { display: flex; flex-direction: column; gap: 1rem; }
+    .card {
+      display: block; border: 1px solid rgba(255,255,255,0.07);
+      padding: 1.6rem 2rem; text-decoration: none; color: inherit;
+      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+      position: relative; overflow: hidden;
+    }
+    .card::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
+      background: var(--gold); transform: scaleY(0); transition: transform 0.2s;
+    }
+    .card:hover { border-color: rgba(200,169,110,0.3); background: rgba(200,169,110,0.04); transform: translateX(4px); }
+    .card:hover::before { transform: scaleY(1); }
+    .card-label { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+    .card-value { font-size: clamp(1rem, 2.2vw, 1.2rem); font-weight: 500; }
+    .card-sub { font-size: 0.75rem; color: var(--muted); margin-top: 0.2rem; }
+
+    /* INSTA BAND */
+    .insta-band {
+      border-top: 1px solid rgba(255,255,255,0.05);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      padding: 2.5rem var(--gap);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;
+      background: rgba(255,255,255,0.015);
+    }
+    .insta-left { font-size: 0.85rem; color: var(--muted); }
+    .insta-left strong { color: var(--off-white); }
+    .insta-btn {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      color: var(--gold); text-decoration: none; font-size: 0.8rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      border: 1px solid rgba(200,169,110,0.3); padding: 0.7rem 1.4rem;
+      transition: background 0.2s, gap 0.2s;
+    }
+    .insta-btn:hover { background: rgba(200,169,110,0.08); gap: 1rem; }
+
+    /* FOOTER */
+    footer {
+      padding: 2.5rem var(--gap);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .footer-logo-wrap { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; }
+    .footer-logo-wrap img { height: 28px; filter: invert(1) brightness(0.5); }
+    .footer-logo-wrap span { font-family: 'Bebas Neue', sans-serif; font-size: 1rem; letter-spacing: 0.12em; color: var(--muted); }
+    .footer-info { font-size: 0.72rem; color: var(--muted); text-align: right; line-height: 1.8; }
+    @media (max-width: 500px) { .footer-info { text-align: left; } }
+
+    /* FLOAT BTN */
+    .float-call {
+      display: none; position: fixed; bottom: 1.2rem; right: 1.2rem;
+      background: var(--gold); color: var(--black);
+      padding: 0.9rem 1.5rem;
+      font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none;
+      z-index: 200; animation: glow 2.5s infinite;
+    }
+    @keyframes glow {
+      0%,100% { box-shadow: 0 6px 30px rgba(200,169,110,0.35); }
+      50%      { box-shadow: 0 6px 50px rgba(200,169,110,0.65); }
+    }
+    @media (max-width: 600px) { .float-call { display: block; } }
+
+    /* REVEAL */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.75s ease, transform 0.75s ease; }
+    .reveal.on { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<a href="tel:+17604858370" class="float-call">📞 Call Now</a>
+
+<header>
+  <a href="#" class="logo-wrap">
+    <img src="logo.png" alt="Apex Floors Co Logo" class="logo-img" />
+    <div class="logo-text">
+      Apex Floors Co
+      <span>Coachella Valley</span>
+    </div>
+  </a>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.instagram.com/apexfloorsco/" target="_blank">Instagram</a>
+    <a href="tel:+17604858370" class="nav-cta">Call Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div id="chips"></div>
+  <div class="hero-inner">
+    <img src="logo.png" alt="Apex Floors Co" class="hero-logo" />
+    <p class="eyebrow">Epoxy Chip Flooring Specialists</p>
+    <h1>Floors Built<em>to Last.</em></h1>
+    <p class="hero-sub">
+      Premium epoxy chip coating for garages, shops, and commercial spaces
+      across the entire Coachella Valley. Tough. Clean. Done right.
+    </p>
+    <div class="cta-row">
+      <a href="tel:+17604858370" class="btn-gold">📞 (760) 485-8370</a>
+      <a href="#contact" class="btn-outline">Get a Free Quote</a>
+    </div>
+  </div>
+  <div class="scroll-line">Scroll</div>
+</section>
+
+<div class="rule"></div>
+
+<section id="services" class="services">
+  <div class="svc reveal">
+    <div class="svc-n">01</div>
+    <div class="svc-title">Garage Floors</div>
+    <div class="svc-desc">Full broadcast chip system that resists oil, chemicals, and years of heavy use without fading or peeling.</div>
+  </div>
+  <div class="svc reveal" style="transition-delay:.1s">
+    <div class="svc-n">02</div>
+    <div class="svc-title">Commercial Spaces</div>
+    <div class="svc-desc">Shops, warehouses, showrooms. Industrial-grade durability with a finish that impresses clients.</div>
+  </div>
+  <div class="svc reveal" style="transition-delay:.2s">
+    <div class="svc-n">03</div>
+    <div class="svc-title">Full Prep & Coat</div>
+    <div class="svc-desc">Diamond grinding, base coat, chip broadcast, UV-resistant topcoat. No shortcuts, no callbacks.</div>
+  </div>
+  <div class="svc reveal" style="transition-delay:.3s">
+    <div class="svc-n">04</div>
+    <div class="svc-title">Free Estimates</div>
+    <div class="svc-desc">Honest pricing, no pressure. We'll come out, measure up, and give you a straight number.</div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section id="contact">
+  <div class="contact-left reveal">
+    <p class="sec-eyebrow">Ready to go?</p>
+    <h2>Let's Get<br><span>Your Floor</span><br>Done.</h2>
+    <p class="contact-body">
+      Call, text, or email — whatever works for you.
+      Serving Palm Springs, Palm Desert, Indio, Coachella,
+      Cathedral City, La Quinta, Rancho Mirage, Desert Hot Springs,
+      and all surrounding areas. We get back to you within 24 hours.
+    </p>
+    <a href="https://www.instagram.com/apexfloorsco/" target="_blank" class="btn-outline">Follow @apexfloorsco</a>
+  </div>
+
+  <div class="cards reveal" style="transition-delay:.15s">
+    <a href="tel:+17604858370" class="card">
+      <div class="card-label">Call or Text</div>
+      <div class="card-value">(760) 485-8370</div>
+      <div class="card-sub">Best way to reach us fast</div>
+    </a>
+    <a href="mailto:apexflooringco@proton.me" class="card">
+      <div class="card-label">Email</div>
+      <div class="card-value">apexflooringco@proton.me</div>
+      <div class="card-sub">We reply within 24 hours</div>
+    </a>
+    <a href="https://www.instagram.com/apexfloorsco/" target="_blank" class="card">
+      <div class="card-label">Instagram</div>
+      <div class="card-value">@apexfloorsco</div>
+      <div class="card-sub">See our work & before/afters</div>
+    </a>
+    <div class="card" style="cursor:default">
+      <div class="card-label">Service Area</div>
+      <div class="card-value" style="font-size:1rem">Entire Coachella Valley</div>
+      <div class="card-sub">Palm Springs · Palm Desert · Indio · La Quinta · Coachella · Cathedral City · Rancho Mirage · Desert Hot Springs</div>
+    </div>
+  </div>
+</section>
+
+<div class="insta-band">
+  <div class="insta-left">
+    <strong>See every job on Instagram.</strong> Before &amp; afters, chip colors, real installs — all at @apexfloorsco.
+  </div>
+  <a href="https://www.instagram.com/apexfloorsco/" target="_blank" class="insta-btn">View @apexfloorsco →</a>
+</div>
+
+<footer>
+  <a href="#" class="footer-logo-wrap">
+    <img src="logo.png" alt="Apex Floors Co" />
+    <span>Apex Floors Co</span>
+  </a>
+  <div class="footer-info">
+    Coachella Valley, CA &nbsp;·&nbsp; (760) 485-8370<br>
+    apexflooringco@proton.me<br>
+    © 2025 Apex Floors Co. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  const colors = ['#c8a96e','#d4b67a','#e8d5a0','#8b7355','#f0e0b0','#a89060','#fff8e8'];
+  const container = document.getElementById('chips');
+  for (let i = 0; i < 45; i++) {
+    const el = document.createElement('div');
+    el.className = 'chip';
+    const w = Math.random() * 7 + 2;
+    const h = w * (Math.random() * 2.5 + 0.4);
+    el.style.cssText = `
+      width:${w}px;height:${h}px;
+      left:${Math.random()*100}%;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      animation-name:chipDrift;
+      animation-duration:${7+Math.random()*7}s;
+      animation-delay:${Math.random()*10}s;
+      animation-iteration-count:infinite;
+      animation-timing-function:linear;
+      transform:rotate(${Math.random()*360}deg);
+    `;
+    container.appendChild(el);
+  }
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
